@@ -1,6 +1,6 @@
 # ==========-==========-========== 設定値 ==========-==========-==========
 # 処理対象にする元の Excel ファイルの場所（プロジェクトからの相対パス）
-EXCEL_PATH = "Excel/HAIR_STYLING_AGENT (2)　フォーム.xlsm"
+EXCEL_PATH = "Excel/HAIR_STYLING_AGENT (ムース・フォーム)2025・11.xlsm"
 
 # バックアップファイルを保存するフォルダ名（プロジェクトからの相対パス）
 BACKUP_PATH = "backup"

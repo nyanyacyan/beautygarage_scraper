@@ -98,8 +98,8 @@ class ProductListScraper:
                 {
                     "A": data["product_code"],           # A列: 元の商品コード（加工なし）
                     "D": data["bulk_product_name"],      # D列: まとめ買い用の商品名
-                    "AC": data["maker_price"],           # AC列: メーカー価格（数値だけ）
-                    "DB": data["product_code_processed"],  # DB列: 加工済み商品コード（末尾に 2 を付与）
+                    "AH": data["maker_price"],           # AC列: メーカー価格（数値だけ）
+                    "DL": data["product_code_processed"],  # DB列: 加工済み商品コード（末尾に 2 を付与）
                 }
             )
 
